@@ -6,7 +6,7 @@ built the same way Mission Local's neighborhood story maps work (MapLibre GL +
 clustering + Pym.js for responsive iframe embedding), but using free, no-API-key
 basemap tiles (OpenFreeMap) instead of Mapbox.
 
-**Live:** `https://<your-username>.github.io/cambridge-day-restaurant-map/`
+**Live:** `https://ctanowitz.github.io/cambridge-day-restaurant-map/`
 (enabled via GitHub Pages — see below)
 
 ## How it's built
