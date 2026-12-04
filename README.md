@@ -9,6 +9,8 @@ basemap tiles (OpenFreeMap) instead of Mapbox.
 **Live:** `https://ctanowitz.github.io/cambridge-day-restaurant-map/`
 (enabled via GitHub Pages — see below)
 
+<a href="https://ctanowitz.github.io/cambridge-day-restaurant-map/">
+
 ## How it's built
 
 - `index.html` / `map.js` / `styles.css` — a plain static page, no build step.
