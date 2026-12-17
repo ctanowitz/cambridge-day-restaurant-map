@@ -82,7 +82,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       }
       if (!entity.address && r.address) entity.address = r.address;
       if (!entity.cuisine && r.cuisine) entity.cuisine = r.cuisine;
-      entity.articles.push({ date: r.date, excerpt: r.excerpt, url: r.url });
+      entity.articles.push({ date: r.date, title: r.title, excerpt: r.excerpt, url: r.url });
     }
     for (const entity of byName.values()) {
       entity.articles.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
@@ -269,9 +269,11 @@ document.addEventListener('DOMContentLoaded', async () => {
   function entityHtml(entity) {
     const articlesHtml = entity.articles.map(a => `
       <div class="popup-article">
-        ${a.date ? `<div class="popup-article-date">${escapeHtml(a.date)}</div>` : ''}
+        ${a.title
+          ? `<a class="popup-article-title" href="${a.url}" target="_blank" rel="noopener">${escapeHtml(a.title)}</a>`
+          : (a.url ? `<a class="popup-link" href="${a.url}" target="_blank" rel="noopener">Read the article →</a>` : '')}
+        ${a.date ? `<div class="popup-article-date">${escapeHtml(formatDate(a.date))}</div>` : ''}
         ${a.excerpt ? `<p class="popup-excerpt">${escapeHtml(a.excerpt)}</p>` : ''}
-        ${a.url ? `<a class="popup-link" href="${a.url}" target="_blank" rel="noopener">Read the article →</a>` : ''}
       </div>
     `).join('');
     return `
@@ -302,6 +304,20 @@ document.addEventListener('DOMContentLoaded', async () => {
       .addTo(map);
   }
 
+  // Displays an ISO date ("2022-09-22") as "September 22, 2022". The stored/sorted
+  // value stays ISO everywhere else -- only formatted here, at render time. Built
+  // from the split components in local time rather than `new Date(iso)`, which
+  // parses a bare date as UTC midnight and can render as the previous day in US
+  // timezones.
+  function formatDate(iso) {
+    if (!iso) return '';
+    const [y, m, d] = iso.split('-').map(Number);
+    if (!y || !m || !d) return iso;
+    return new Date(y, m - 1, d).toLocaleDateString('en-US', {
+      year: 'numeric', month: 'long', day: 'numeric',
+    });
+  }
+
   function escapeHtml(s) {
     return String(s).replace(/[&<>"']/g, (c) => ({
       '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
@@ -321,11 +337,12 @@ document.addEventListener('DOMContentLoaded', async () => {
       const newest = entity.articles[0];
       const li = document.createElement('li');
       li.dataset.id = entity._id;
-      const meta = [entity.cuisine, entity.neighborhood, newest.date].filter(Boolean).join(' · ');
+      const meta = [entity.cuisine, entity.neighborhood, formatDate(newest.date)].filter(Boolean).join(' · ');
       const articleCount = entity.articles.length > 1 ? ` · ${entity.articles.length} articles` : '';
       li.innerHTML = `
         <p class="story-name">${escapeHtml(entity.name)}</p>
         <p class="story-meta">${meta}${articleCount}</p>
+        ${newest.title ? `<p class="story-headline">${escapeHtml(newest.title)}</p>` : ''}
         ${newest.excerpt ? `<p class="story-excerpt">${escapeHtml(newest.excerpt)}</p>` : ''}
       `;
       li.addEventListener('click', () => {
