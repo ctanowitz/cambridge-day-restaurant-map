@@ -7363,7 +7363,7 @@
     "title": "Fish sandwiches and Newark Portagee rolls at The Neighborhood",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2023/03/030823fi-Meek-Newark-Portagee.jpg",
     "date": "2023-03-09",
-    "cuisine": null,
+    "cuisine": "Portuguese",
     "lat": 42.3814955,
     "lng": -71.0973497
   },
@@ -7375,7 +7375,7 @@
     "title": "Fruit compote, pour-over and brekky burritos at Barismo",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2023/03/030223fi-Meek-Barismo-granola.jpg",
     "date": "2023-03-02",
-    "cuisine": null,
+    "cuisine": "Cafe/Brunch",
     "lat": 42.370484,
     "lng": -71.1044197
   },
@@ -7387,7 +7387,7 @@
     "title": "Lobster tempura ramen at WakuWaku",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2023/02/022323fi-Meek-WakuWaku.jpg",
     "date": "2023-02-24",
-    "cuisine": null,
+    "cuisine": "Japanese Ramen",
     "lat": 42.3735948,
     "lng": -71.1208297
   },
@@ -7399,7 +7399,7 @@
     "title": "Brazilian cheese rolls and whipped scrambled eggs at Bom Dough",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2023/02/020823i-Meek-Bom-Dough-egg-sandwiches.jpg",
     "date": "2023-02-08",
-    "cuisine": null,
+    "cuisine": "Brazilian Bakery/Cafe",
     "lat": 42.3735442,
     "lng": -71.0985998
   },
@@ -7411,7 +7411,7 @@
     "title": "Creole mahi, quail and fried oysters at Season to Taste",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2023/02/020123fi-Season-to-Taste-quail.jpg",
     "date": "2023-02-01",
-    "cuisine": null,
+    "cuisine": "New England/Southern",
     "lat": 42.3823964,
     "lng": -71.1199941
   },
@@ -7423,7 +7423,7 @@
     "title": "Foodstuffs: Bon Me will come to North Point; Eatery spaces available in Kendall and Central",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2023/01/013123fi-Bon-Me.jpg",
     "date": "2023-02-01",
-    "cuisine": null,
+    "cuisine": "Vietnamese-inspired Asian",
     "lat": 42.3728136,
     "lng": -71.1186636
   },
@@ -7435,7 +7435,7 @@
     "title": "Foodstuffs: Bon Me will come to North Point; Eatery spaces available in Kendall and Central",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2023/01/013123fi-Bon-Me.jpg",
     "date": "2023-02-01",
-    "cuisine": null,
+    "cuisine": "Chinese-American/Sichuan",
     "lat": 42.3636937,
     "lng": -71.1011984
   },
@@ -7447,7 +7447,7 @@
     "title": "Chicken kapow at Prik Nam Pla",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2023/01/011923fi-Meek-Prik-Nam-Pla-meal.jpg",
     "date": "2023-01-19",
-    "cuisine": null,
+    "cuisine": "Thai",
     "lat": 42.3973143,
     "lng": -71.122025
   },
@@ -7459,7 +7459,7 @@
     "title": "Chicken three ways at Nubar",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2023/01/011123fi-Meek-Nubar-chicken-panini.jpg",
     "date": "2023-01-11",
-    "cuisine": null,
+    "cuisine": "American",
     "lat": 42.3772273,
     "lng": -71.1229801
   },
@@ -7471,7 +7471,7 @@
     "title": "Egg, eel and dumb dudes at Yakitori Totto",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2023/01/010622fi-Meek-Yakitori-Totto-skewer.jpg",
     "date": "2023-01-06",
-    "cuisine": null,
+    "cuisine": "Japanese (Yakitori)",
     "lat": 42.393216,
     "lng": -71.0782441
   },
@@ -7483,7 +7483,7 @@
     "title": "Foodstuffs: January brings Veggie Monster newsletter by Clover, prix fixe at Lexington",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2023/01/010322fi-Clover-Roman-Tomato-Soup.jpg",
     "date": "2023-01-03",
-    "cuisine": null,
+    "cuisine": "Vegetarian fast food",
     "lat": 42.363904,
     "lng": -71.1016458
   },
@@ -7495,7 +7495,7 @@
     "title": "Foodstuffs: January brings Veggie Monster newsletter by Clover, prix fixe at Lexington",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2023/01/010322fi-Clover-Roman-Tomato-Soup.jpg",
     "date": "2023-01-03",
-    "cuisine": null,
+    "cuisine": "New American",
     "lat": 42.3721147,
     "lng": -71.0755137
   },
@@ -7507,7 +7507,7 @@
     "title": "Kimchi and coffee at Revival Cafe",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/12/122822fi-Meek-Revival.jpg",
     "date": "2022-12-28",
-    "cuisine": null,
+    "cuisine": "Cafe/Bakery",
     "lat": 42.3944653,
     "lng": -71.1461061
   },
@@ -7519,7 +7519,7 @@
     "title": "Spicy knife-cut noodles at Pagu",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/12/122122fi-Carly-D.-Pagu-noodles.jpg",
     "date": "2022-12-22",
-    "cuisine": null,
+    "cuisine": "Spanish-Asian fusion",
     "lat": 42.3623915,
     "lng": -71.0989393
   },
@@ -7531,7 +7531,7 @@
     "title": "Puritan Oyster Bar comes to Inman in January, while Mary Chung\u2019s plans to close in Central",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/12/121422fi-Puritan-oyster-lobster-roll.jpg",
     "date": "2022-12-14",
-    "cuisine": null,
+    "cuisine": "Seafood/Oyster Bar",
     "lat": 42.3730348,
     "lng": -71.0968115
   },
@@ -7543,7 +7543,7 @@
     "title": "Lobster casserole at the Mount Vernon Restaurant",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/12/120722i-Meek-Mount-Vernon-lobster-casserole.jpg",
     "date": "2022-12-08",
-    "cuisine": null,
+    "cuisine": "Classic New England",
     "lat": 42.3859235,
     "lng": -71.0783294
   },
@@ -7555,7 +7555,7 @@
     "title": "El Jefe\u2019s fundraises Tuesday for Abercrombie, hoping larger location sets a customer record",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/12/120522i-Ben-Abercrombie.jpg",
     "date": "2022-12-05",
-    "cuisine": null,
+    "cuisine": "Mexican",
     "lat": 42.3732644,
     "lng": -71.1200718
   },
@@ -7567,7 +7567,7 @@
     "title": "Intimate ambiance, creative small plates and delicious wine at Spoke",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/12/120122i-Meek-Spoke.jpg",
     "date": "2022-12-01",
-    "cuisine": null,
+    "cuisine": "Eclectic Tapas",
     "lat": 42.3989647,
     "lng": -71.1241965
   },
@@ -7579,7 +7579,7 @@
     "title": "Asian cone ice cream and mochi doughnut shop soft opens on Church Street in Harvard Square",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/11/112322fi-Taiyaki-NYC-Dough-Club.jpg",
     "date": "2022-11-23",
-    "cuisine": null,
+    "cuisine": "Japanese Ice Cream",
     "lat": 42.2833483,
     "lng": -71.3453123
   },
@@ -7591,7 +7591,7 @@
     "title": "Asian cone ice cream and mochi doughnut shop soft opens on Church Street in Harvard Square",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/11/112322fi-Taiyaki-NYC-Dough-Club.jpg",
     "date": "2022-11-23",
-    "cuisine": null,
+    "cuisine": "Mochi Doughnuts",
     "lat": 42.2833483,
     "lng": -71.3453123
   },
@@ -7603,7 +7603,7 @@
     "title": "Blank Street Coffee, known for bland efficiency, to open in a former Harvard Square Starbucks",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/11/112122fi-Soccer-Daddy-Blank-Street.jpg",
     "date": "2022-11-21",
-    "cuisine": null,
+    "cuisine": "Coffee",
     "lat": 42.3733053,
     "lng": -71.1190658
   },
@@ -7615,7 +7615,7 @@
     "title": "Crepes, coffee and community at Little Crepe Cafe",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/11/111622fi-Meek-Little-Crepe.jpg",
     "date": "2022-11-16",
-    "cuisine": null,
+    "cuisine": "French Cr\u00eaperie",
     "lat": 42.3831266,
     "lng": -71.1160019
   },
@@ -7627,7 +7627,7 @@
     "title": "Roast chicken and lean Jam\u00f3n Serrano at Juliet",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/11/110922fi-Meek-Juliet-roast-chicken.jpg",
     "date": "2022-11-09",
-    "cuisine": null,
+    "cuisine": "French Bistro",
     "lat": 42.3797889,
     "lng": -71.0969147
   },
@@ -7639,7 +7639,7 @@
     "title": "Freshen that up for you? Chain coffee shops Starbucks, Dunkin' are revived in Harvard",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/11/110422fi-Dunkin-Tap-System.jpg",
     "date": "2022-11-04",
-    "cuisine": null,
+    "cuisine": "Coffee shop",
     "lat": 42.3737524,
     "lng": -71.113147
   },
@@ -7651,7 +7651,7 @@
     "title": "Freshen that up for you? Chain coffee shops Starbucks, Dunkin' are revived in Harvard",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/11/110422fi-Dunkin-Tap-System.jpg",
     "date": "2022-11-04",
-    "cuisine": null,
+    "cuisine": "Coffee/Doughnuts",
     "lat": 42.3878514,
     "lng": -71.1422949
   },
@@ -7663,7 +7663,7 @@
     "title": "Ample, affordable lunch specials and a vibrant atmosphere at Mu Lan",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/11/110222i-Meek-Mu-Lan.jpg",
     "date": "2022-11-02",
-    "cuisine": null,
+    "cuisine": "Taiwanese/Chinese",
     "lat": 42.3663317,
     "lng": -71.0943227
   },
@@ -7675,7 +7675,7 @@
     "title": "Snails and salads at Batifol",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/10/102622fi-Meek-Batifol-snails.jpg",
     "date": "2022-10-27",
-    "cuisine": null,
+    "cuisine": "French",
     "lat": 42.3648049,
     "lng": -71.0831961
   },
@@ -7687,7 +7687,7 @@
     "title": "Turkey club comfort at Kelly\u2019s Diner",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/10/102022fi-Meek-Kellys-Diner.jpg",
     "date": "2022-10-20",
-    "cuisine": null,
+    "cuisine": "Diner/American",
     "lat": 42.3998113,
     "lng": -71.1125087
   },
@@ -7699,7 +7699,7 @@
     "title": "Cool cafe ambiance and noodles at Bosso Ramen Tavern",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/10/101222fi-Bosso-Ramen-Tavern.jpg",
     "date": "2022-10-12",
-    "cuisine": null,
+    "cuisine": "Japanese (Ramen/Izakaya)",
     "lat": 42.372172,
     "lng": -71.1182802
   },
@@ -7711,7 +7711,7 @@
     "title": "Iggy's Bread plans a coffee-and-croissants cafe",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/10/100722fi-Iggys-croissant.jpg",
     "date": "2022-10-07",
-    "cuisine": null,
+    "cuisine": "Bakery",
     "lat": 42.3936281,
     "lng": -71.1482781
   },
@@ -7723,7 +7723,7 @@
     "title": "When you can't get enough baklava, try these indulgences from menus around Cambridge",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/09/092922fi-baklava-ice-cream.jpg",
     "date": "2022-09-30",
-    "cuisine": null,
+    "cuisine": "Breakfast/Diner",
     "lat": 42.3637778,
     "lng": -71.1017139
   },
@@ -7735,7 +7735,7 @@
     "title": "When you can't get enough baklava, try these indulgences from menus around Cambridge",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/09/092922fi-baklava-ice-cream.jpg",
     "date": "2022-09-30",
-    "cuisine": null,
+    "cuisine": "Ice cream",
     "lat": 42.3636093,
     "lng": -71.100136
   },
@@ -7747,7 +7747,7 @@
     "title": "When you can't get enough baklava, try these indulgences from menus around Cambridge",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/09/092922fi-baklava-ice-cream.jpg",
     "date": "2022-09-30",
-    "cuisine": null,
+    "cuisine": "Mediterranean",
     "lat": 42.3894471,
     "lng": -71.1192021
   },
@@ -7759,7 +7759,7 @@
     "title": "Back to school with the meticulous M\u00e2e Asian Eatery",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/09/092822fi-Meek-Maes.jpg",
     "date": "2022-09-28",
-    "cuisine": null,
+    "cuisine": "Thai/Vietnamese",
     "lat": 42.3633423,
     "lng": -71.0968158
   },
@@ -7771,7 +7771,7 @@
     "title": "Back to school south-of-the-border fare at Cambridge Common",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/09/092122i-Meek-Cambridge-Common.jpg",
     "date": "2022-09-21",
-    "cuisine": null,
+    "cuisine": "American Pub",
     "lat": 42.3820947,
     "lng": -71.119499
   },
@@ -7783,7 +7783,7 @@
     "title": "Back to school old-school \u2019za at Pinocchio\u2019s",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/09/091422i-Meek-What-Were-Having-Pinocchios-pizza.jpg",
     "date": "2022-09-14",
-    "cuisine": null,
+    "cuisine": "Sicilian Pizza",
     "lat": 42.3719941,
     "lng": -71.1203655
   },
@@ -7795,7 +7795,7 @@
     "title": "Back-to-school food at Mike\u2019s Food & Spirits",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/09/090722i-Meek-Mikes-sub.jpg",
     "date": "2022-09-08",
-    "cuisine": null,
+    "cuisine": "Italian-American",
     "lat": 42.3965512,
     "lng": -71.1226964
   },
@@ -7807,7 +7807,7 @@
     "title": "A true cantina experience at Orale Mexican Grille",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/08/083122fi-Meek-Orale-tacos.jpg",
     "date": "2022-08-31",
-    "cuisine": null,
+    "cuisine": "Mexican",
     "lat": 42.3726024,
     "lng": -71.090843
   },
@@ -7819,7 +7819,7 @@
     "title": "Small plates with big flavor at Barcelona Wine Bar",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/08/082422fi-Meek-Barcelona-Wine-Bar.jpg",
     "date": "2022-08-25",
-    "cuisine": null,
+    "cuisine": "Spanish Tapas",
     "lat": 42.3827224,
     "lng": -71.1199477
   },
@@ -7831,7 +7831,7 @@
     "title": "Posh pescatarian small plates at Mo\u00ebca",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/08/081722i-Meek-What-Were-Having-Moeca-Unicorn-Oysters.jpg",
     "date": "2022-08-17",
-    "cuisine": null,
+    "cuisine": "Italian Seafood",
     "lat": 42.381858,
     "lng": -71.12013
   },
@@ -7843,7 +7843,7 @@
     "title": "A big omakase night out at Umami",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/08/081022fi-Meek-quail-and-roe.jpg",
     "date": "2022-08-10",
-    "cuisine": null,
+    "cuisine": "Japanese Omakase/Sushi",
     "lat": 42.3966284,
     "lng": -71.1297973
   },
@@ -7855,7 +7855,7 @@
     "title": "Saag and samosas at the new Tanjore",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/07/072722fi-Meek-Tanjore.jpg",
     "date": "2022-07-28",
-    "cuisine": null,
+    "cuisine": "Indian",
     "lat": 42.3676867,
     "lng": -71.1078828
   },
@@ -7867,7 +7867,7 @@
     "title": "Buddha Bowls and other veggie goodness at Life Alive",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/07/072022fi-Meek-Life-Alive.jpg",
     "date": "2022-07-20",
-    "cuisine": null,
+    "cuisine": "Healthy Vegetarian",
     "lat": 42.3666438,
     "lng": -71.1053705
   },
@@ -7879,7 +7879,7 @@
     "title": "Tuscan vegetable soup for a late lunch at Toscano",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/07/071322i-Meek-What-Were-Having-Toscano-a.jpg",
     "date": "2022-07-13",
-    "cuisine": null,
+    "cuisine": "Tuscan Italian",
     "lat": 42.3743748,
     "lng": -71.1219876
   },
@@ -7891,7 +7891,7 @@
     "title": "Outdoors fare at the Fresh Pond Beer Garden and Ma Magoo\u2019s",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/07/070622i-Meek-What-Were-Having-Fresh-Pond-Beer-Garden.jpg",
     "date": "2022-07-06",
-    "cuisine": null,
+    "cuisine": "Beer Garden",
     "lat": 42.3915674,
     "lng": -71.1392118
   },
@@ -7903,7 +7903,7 @@
     "title": "Outdoors fare at the Fresh Pond Beer Garden and Ma Magoo\u2019s",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/07/070622i-Meek-What-Were-Having-Fresh-Pond-Beer-Garden.jpg",
     "date": "2022-07-06",
-    "cuisine": null,
+    "cuisine": "Greek-style Pizza & Subs",
     "lat": 42.3880145,
     "lng": -71.1423891
   },
@@ -7915,7 +7915,7 @@
     "title": "Old-school classics at Casa Portugal",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/06/062922fi-Meek-Casa-Portugal.jpg",
     "date": "2022-06-29",
-    "cuisine": null,
+    "cuisine": "Portuguese",
     "lat": 42.373151,
     "lng": -71.097358
   },
@@ -7927,7 +7927,7 @@
     "title": "Egg and cheese sandwiches at the revived Diesel Cafe",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/06/062222i-Meek-What-Were-Having-Diesel-sandwich.jpg",
     "date": "2022-06-22",
-    "cuisine": null,
+    "cuisine": "Coffee/Cafe",
     "lat": 42.3957066,
     "lng": -71.1219679
   },
@@ -7939,7 +7939,7 @@
     "title": "Tapas at the revived Grafton Street Pub",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/06/061522fi-Meek-Grafton-Street-Pub.jpg",
     "date": "2022-06-15",
-    "cuisine": null,
+    "cuisine": "New American",
     "lat": 42.371794,
     "lng": -71.1209929
   },
@@ -7951,7 +7951,7 @@
     "title": "Umami Bowls with roasted chicken at Shy Bird",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/06/060822fi-Meek-Shy-Bird.jpg",
     "date": "2022-06-08",
-    "cuisine": null,
+    "cuisine": "Roast Chicken",
     "lat": 42.3626891,
     "lng": -71.0840609
   },
@@ -7963,7 +7963,7 @@
     "title": "Ice cream sold in warm and whimsical cones, mochi doughnuts coming to Harvard Square",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/06/060322fi-Taiyaki-NYC.jpg",
     "date": "2022-06-04",
-    "cuisine": null,
+    "cuisine": "Japanese Ice Cream/Dessert",
     "lat": 42.2833483,
     "lng": -71.3453123
   },
@@ -7975,7 +7975,7 @@
     "title": "Ice cream sold in warm and whimsical cones, mochi doughnuts coming to Harvard Square",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/06/060322fi-Taiyaki-NYC.jpg",
     "date": "2022-06-04",
-    "cuisine": null,
+    "cuisine": "Mochi Doughnuts",
     "lat": 42.2833483,
     "lng": -71.3453123
   },
@@ -7987,7 +7987,7 @@
     "title": "Gumbo at The Boiling Crab",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/05/052522fi-Meek-Boiling-Crab.jpg",
     "date": "2022-05-25",
-    "cuisine": null,
+    "cuisine": "Cajun Seafood",
     "lat": 42.3722477,
     "lng": -71.1212011
   },
@@ -7999,7 +7999,7 @@
     "title": "Saut\u00e9ed shrimp at the J and J Restaurant",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/05/051822i-Meek-J-and-J-shrimp.jpg",
     "date": "2022-05-18",
-    "cuisine": null,
+    "cuisine": "Portuguese",
     "lat": 42.3803131,
     "lng": -71.0900725
   },
@@ -8011,7 +8011,7 @@
     "title": "Shroom shawarma at Koshari Mama",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/05/051022fi-Meek-Koshari-Mama.jpg",
     "date": "2022-05-10",
-    "cuisine": null,
+    "cuisine": "Egyptian",
     "lat": 42.3839284,
     "lng": -71.108685
   },
@@ -8023,7 +8023,7 @@
     "title": "Brunchy lunch and grain bowls in Harvard Square",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/05/050422fi-Meek-DIg-Inn.jpg",
     "date": "2022-05-05",
-    "cuisine": null,
+    "cuisine": "Healthy Grain Bowls",
     "lat": 42.3630954,
     "lng": -71.0837806
   },
@@ -8035,7 +8035,7 @@
     "title": "Brunchy lunch and grain bowls in Harvard Square",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/05/050422fi-Meek-DIg-Inn.jpg",
     "date": "2022-05-05",
-    "cuisine": null,
+    "cuisine": "New England",
     "lat": 42.3722195,
     "lng": -71.1228956
   },
@@ -8047,7 +8047,7 @@
     "title": "Brunchy lunch and grain bowls in Harvard Square",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/05/050422fi-Meek-DIg-Inn.jpg",
     "date": "2022-05-05",
-    "cuisine": null,
+    "cuisine": "Australian Cafe",
     "lat": 42.3736083,
     "lng": -71.1206904
   },
@@ -8059,7 +8059,7 @@
     "title": "Brunchy lunch and grain bowls in Harvard Square",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/05/050422fi-Meek-DIg-Inn.jpg",
     "date": "2022-05-05",
-    "cuisine": null,
+    "cuisine": "American Tavern",
     "lat": 42.373158,
     "lng": -71.119459
   },
@@ -8071,7 +8071,7 @@
     "title": "Alewife will soon be served some fun (with ID): Fresh Pond Beer Garden secures its licensing",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/05/050322fi-Trillium-Garden-on-The-Greenway.jpg",
     "date": "2022-05-04",
-    "cuisine": null,
+    "cuisine": "Beer Garden/Food Trucks",
     "lat": 42.3912675,
     "lng": -71.1380643
   },
@@ -8083,7 +8083,7 @@
     "title": "Glorious guac at Gustazo",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/04/042722i-Meek-Gustazo-guacamole.jpg",
     "date": "2022-04-27",
-    "cuisine": null,
+    "cuisine": "Cuban",
     "lat": 42.3916165,
     "lng": -71.1229941
   },
@@ -8095,7 +8095,7 @@
     "title": "Season to Taste can 'thrive' at a bigger location, but it means closing down the Mix-it restaurant",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/04/042022fi-Mixit.jpg",
     "date": "2022-04-21",
-    "cuisine": null,
+    "cuisine": "Farm-to-table",
     "lat": 42.3823964,
     "lng": -71.1199941
   },
@@ -8107,7 +8107,7 @@
     "title": "Wraps at Pita and Wrapro",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/04/042022fi-Wrapro.jpg",
     "date": "2022-04-20",
-    "cuisine": null,
+    "cuisine": "Middle Eastern",
     "lat": 42.3740491,
     "lng": -71.1005657
   },
@@ -8119,7 +8119,7 @@
     "title": "Harvard Square's Caf\u00e9 Pamplona is inspiration for coffee shop and bookstore around the corner",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/04/041922fi-Faro-Cafe.jpg",
     "date": "2022-04-20",
-    "cuisine": null,
+    "cuisine": "Coffee shop/Bookstore",
     "lat": 42.371249,
     "lng": -71.1146863
   },
@@ -8131,7 +8131,7 @@
     "title": "After 36 years, Porter Square's Passage to India travels across town to Cambridge Crossing site",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/04/041922fi-Passage-to-India.jpg",
     "date": "2022-04-19",
-    "cuisine": null,
+    "cuisine": "Indian",
     "lat": 42.3707586,
     "lng": -71.0749405
   },
@@ -8143,7 +8143,7 @@
     "title": "Tacos and tequila with a spin at Mex",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/04/041322fi-Meek-Mex.jpg",
     "date": "2022-04-13",
-    "cuisine": null,
+    "cuisine": "Mexican",
     "lat": 42.3633602,
     "lng": -71.0920247
   },
@@ -8155,7 +8155,7 @@
     "title": "Turkish fare at Lavash Bar & Grille",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/04/040622fi-Meek-Lavash-Bar-Grille.jpg",
     "date": "2022-04-06",
-    "cuisine": null,
+    "cuisine": "Turkish",
     "lat": 42.3878553,
     "lng": -71.1404605
   },
@@ -8167,7 +8167,7 @@
     "title": "Revivals of Republiks and Scholars",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/03/033022fi-Meek-Thirsty-Scholar.jpg",
     "date": "2022-03-30",
-    "cuisine": null,
+    "cuisine": "American Pub",
     "lat": 42.3731259,
     "lng": -71.097027
   },
@@ -8179,7 +8179,7 @@
     "title": "Grafton Street reopens within Harvard Square, replacing Park restaurant under same owners",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/03/032522fi-Grafton-Street.jpg",
     "date": "2022-03-25",
-    "cuisine": null,
+    "cuisine": "New American",
     "lat": 42.3717931,
     "lng": -71.1210128
   },
@@ -8191,7 +8191,7 @@
     "title": "The international flavors of Trolley Square",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/03/032322fi-Meek-Season-to-Taste.jpg",
     "date": "2022-03-23",
-    "cuisine": null,
+    "cuisine": "Persian",
     "lat": 42.3973928,
     "lng": -71.1299242
   },
@@ -8203,7 +8203,7 @@
     "title": "The international flavors of Trolley Square",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/03/032322fi-Meek-Season-to-Taste.jpg",
     "date": "2022-03-23",
-    "cuisine": null,
+    "cuisine": "Eclectic American",
     "lat": 42.3823964,
     "lng": -71.1199941
   },
@@ -8215,7 +8215,7 @@
     "title": "The international flavors of Trolley Square",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/03/032322fi-Meek-Season-to-Taste.jpg",
     "date": "2022-03-23",
-    "cuisine": null,
+    "cuisine": "Northern Chinese",
     "lat": 42.396792,
     "lng": -71.129926
   },
@@ -8227,7 +8227,7 @@
     "title": "The international flavors of Trolley Square",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/03/032322fi-Meek-Season-to-Taste.jpg",
     "date": "2022-03-23",
-    "cuisine": null,
+    "cuisine": "Japanese Omakase",
     "lat": 42.3966284,
     "lng": -71.1297973
   },
@@ -8239,7 +8239,7 @@
     "title": "The international flavors of Trolley Square",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/03/032322fi-Meek-Season-to-Taste.jpg",
     "date": "2022-03-23",
-    "cuisine": null,
+    "cuisine": "Greek",
     "lat": 42.3964474,
     "lng": -71.1294596
   },
@@ -8251,7 +8251,7 @@
     "title": "Newtowne Grille ends 56 years in Porter Square; A new restaurant from Sugar & Spice is expected",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/03/031722fi-Newtowne-Grill.jpg",
     "date": "2022-03-17",
-    "cuisine": null,
+    "cuisine": "Thai",
     "lat": 42.3896505,
     "lng": -71.1199094
   },
@@ -8263,7 +8263,7 @@
     "title": "Weekend brunch in Central Square",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/03/031622fi-Meek-Brookline-Lunch.jpg",
     "date": "2022-03-17",
-    "cuisine": null,
+    "cuisine": "American Diner",
     "lat": 42.3637778,
     "lng": -71.1017139
   },
@@ -8275,7 +8275,7 @@
     "title": "Weekend brunch in Central Square",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/03/031622fi-Meek-Brookline-Lunch.jpg",
     "date": "2022-03-17",
-    "cuisine": null,
+    "cuisine": "American Diner",
     "lat": 42.3658043,
     "lng": -71.1034216
   },
@@ -8287,7 +8287,7 @@
     "title": "Weekend brunch in Central Square",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/03/031622fi-Meek-Brookline-Lunch.jpg",
     "date": "2022-03-17",
-    "cuisine": null,
+    "cuisine": "Italian-American",
     "lat": 42.3640063,
     "lng": -71.1018061
   },
@@ -8299,7 +8299,7 @@
     "title": "Friendly Toast says it's coming to Harvard, opening in spring to replace Grafton Street",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/03/031022fi-Meek-Friendly-Toast.jpg",
     "date": "2022-03-10",
-    "cuisine": null,
+    "cuisine": "Brunch/Breakfast",
     "lat": 42.3722291,
     "lng": -71.1159379
   },
@@ -8311,7 +8311,7 @@
     "title": "Egg cream sours and duck at La Royal",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/03/030922fi-Bailee-P.-La-Royal.jpg",
     "date": "2022-03-09",
-    "cuisine": null,
+    "cuisine": "Peruvian",
     "lat": 42.3828679,
     "lng": -71.1315211
   },
@@ -8323,7 +8323,7 @@
     "title": "Crab rolls at Legal Sea Foods",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/03/030222fi-Meek-crab-roll.jpg",
     "date": "2022-03-02",
-    "cuisine": null,
+    "cuisine": "Seafood",
     "lat": 42.3957314,
     "lng": -71.0810221
   },
@@ -8335,7 +8335,7 @@
     "title": "Chirashi at Ebi Sushi",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/02/022322fi-Meek-Ebi-chirashi.jpg",
     "date": "2022-02-23",
-    "cuisine": null,
+    "cuisine": "Japanese/Sushi",
     "lat": 42.3790104,
     "lng": -71.0946977
   },
@@ -8347,7 +8347,7 @@
     "title": "Tiki bar tapas at Wusong Road",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/02/021622fi-Wusong-Road-bao.jpg",
     "date": "2022-02-17",
-    "cuisine": null,
+    "cuisine": "Chinese Tiki",
     "lat": 42.3729015,
     "lng": -71.1221587
   },
@@ -8359,7 +8359,7 @@
     "title": "Clean eating at NU Kitchen",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/02/020922fi-Meek-NU-Kitchen-scramble.jpg",
     "date": "2022-02-10",
-    "cuisine": null,
+    "cuisine": "Healthy/Vegetarian-leaning",
     "lat": 42.3796729,
     "lng": -71.091702
   },
@@ -8371,7 +8371,7 @@
     "title": "Clean eating at NU Kitchen",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/02/020922fi-Meek-NU-Kitchen-scramble.jpg",
     "date": "2022-02-10",
-    "cuisine": null,
+    "cuisine": "Nepali/Himalayan",
     "lat": 42.3815252,
     "lng": -71.0978897
   },
@@ -8383,7 +8383,7 @@
     "title": "Wine dinners at Forage",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/02/020322fi-Meek-Forage-carrot-pastrami-schnitzel.jpg",
     "date": "2022-02-03",
-    "cuisine": null,
+    "cuisine": "Locally sourced New American",
     "lat": 42.37921,
     "lng": -71.1271191
   },
@@ -8395,7 +8395,7 @@
     "title": "Whole Heart Provisions space near Central available for a new independent restaurant",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/01/013022fi-Whole-Heart.jpg",
     "date": "2022-01-31",
-    "cuisine": null,
+    "cuisine": "Vegan",
     "lat": 42.3735504,
     "lng": -71.0987548
   },
@@ -8407,7 +8407,7 @@
     "title": "Veggie crepes at Mr. Crepe",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/01/012622fi-Meek-Mr.-Crepe.jpg",
     "date": "2022-01-26",
-    "cuisine": null,
+    "cuisine": "Crepes/Cafe",
     "lat": 42.3965778,
     "lng": -71.1227278
   },
@@ -8419,7 +8419,7 @@
     "title": "Harvard Square home of a Painted Burro eatery will make perfect sense: old Border Cafe space",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/01/011722fi-Border-Cafe.jpg",
     "date": "2022-01-17",
-    "cuisine": null,
+    "cuisine": "Mexican",
     "lat": 42.3743026,
     "lng": -71.1202392
   },
@@ -8431,7 +8431,7 @@
     "title": "Deconstructed Grilled Cheese & Tomato at Source",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/01/011222i-Meek-Source-Deconstructed-Grilled-Cheese-Tomato.jpg",
     "date": "2022-01-12",
-    "cuisine": null,
+    "cuisine": "Pizza/Pasta",
     "lat": 42.3745368,
     "lng": -71.1200405
   },
@@ -8443,7 +8443,7 @@
     "title": "English muffin breakfast sandwiches at Vinal Bakery",
     "image": "https://www.cambridgeday.com/wp-content/uploads/2022/01/010522fi-Miko-B.-Vinal-Bakery-Miss-Maple-G.O.A.T.jpg",
     "date": "2022-01-05",
-    "cuisine": null,
+    "cuisine": "Bakery/Cafe",
     "lat": 42.3780421,
     "lng": -71.091635
   },
@@ -8452,10 +8452,10 @@
     "address": "16-18 Eliot St LG1, Cambridge, MA 02138, USA",
     "excerpt": "Cambridge saw one establishment, Harvard Square\u2019s Too Hot, get a nod.",
     "url": "https://www.cambridgeday.com/2026/12/16/michelin-rankings-not-so-hot/",
-    "title": null,
-    "image": null,
+    "title": "Michelin rankings not so hot for area",
+    "image": "https://www.cambridgeday.com/wp-content/uploads/2026/12/20250820_161705119_iOS-scaled.jpg",
     "date": "2026-12-16",
-    "cuisine": null,
+    "cuisine": "Szechuan Chinese",
     "lat": 42.3720348,
     "lng": -71.1215162
   },
@@ -8464,10 +8464,10 @@
     "address": "234 Elm St.",
     "excerpt": "At Sugidama Soba & Izakaya in Davis Square, one of the area\u2019s few soba noodle spots, it\u2019s the lobster wrap: a tempura-fried treat packed with succulent lobster meat and crab stick",
     "url": "https://www.cambridgeday.com/2026/12/16/sugidama-serves-lobster-japanese-twist/",
-    "title": null,
-    "image": null,
+    "title": "Sugidama serves lobster with a Japanese twist",
+    "image": "https://www.cambridgeday.com/wp-content/uploads/2026/12/20261205_230936898_iOS-1-scaled.jpg",
     "date": "2026-12-16",
-    "cuisine": null,
+    "cuisine": "Japanese (Soba/Izakaya)",
     "lat": 42.5766887,
     "lng": -71.0667306
   },
@@ -8476,10 +8476,10 @@
     "address": "1 Bow Mkt Wy #12, Somerville, MA 02143, USA",
     "excerpt": "Saus, the casual fry eatery in Bow Market, will mark its final date of service on Dec. 13.",
     "url": "https://www.cambridgeday.com/2026/12/06/saus-will-close/",
-    "title": null,
-    "image": null,
+    "title": "Bow Market\u2019s french fry eatery Saus is closing Dec. 13",
+    "image": "https://www.cambridgeday.com/wp-content/uploads/2026/12/Saus-sign-scaled.jpg",
     "date": "2026-12-06",
-    "cuisine": null,
+    "cuisine": "Vegetarian fries/poutine",
     "lat": 42.3812686,
     "lng": -71.0981306
   },
@@ -8488,10 +8488,10 @@
     "address": "1760 Massachusetts Ave.",
     "excerpt": "Sub Shop is a gourmet spot that had previously been a pop-up in Boston\u2019s Fort Point area. Owner Josh Winer has refurbished the Half Shell space and relaunched to early raves.",
     "url": "https://www.cambridgeday.com/2026/12/05/sub-shop-good-start/",
-    "title": null,
-    "image": null,
+    "title": "Sub Shop's drawing sell-out crowds",
+    "image": "https://www.cambridgeday.com/wp-content/uploads/2026/12/subshop-line-scaled.jpg",
     "date": "2026-12-05",
-    "cuisine": null,
+    "cuisine": "Sandwiches/Subs",
     "lat": 42.4473758,
     "lng": -71.2275312
   }
