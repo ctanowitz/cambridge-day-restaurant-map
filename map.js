@@ -82,7 +82,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       }
       if (!entity.address && r.address) entity.address = r.address;
       if (!entity.cuisine && r.cuisine) entity.cuisine = r.cuisine;
-      entity.articles.push({ date: r.date, title: r.title, excerpt: r.excerpt, url: r.url });
+      entity.articles.push({ date: r.date, title: r.title, excerpt: r.excerpt, url: r.url, image: r.image });
     }
     for (const entity of byName.values()) {
       entity.articles.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
@@ -269,6 +269,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   function entityHtml(entity) {
     const articlesHtml = entity.articles.map(a => `
       <div class="popup-article">
+        ${a.image ? `<img class="popup-article-image" src="${a.image}" alt="" loading="lazy">` : ''}
         ${a.title
           ? `<a class="popup-article-title" href="${a.url}" target="_blank" rel="noopener">${escapeHtml(a.title)}</a>`
           : (a.url ? `<a class="popup-link" href="${a.url}" target="_blank" rel="noopener">Read the article →</a>` : '')}
@@ -340,10 +341,15 @@ document.addEventListener('DOMContentLoaded', async () => {
       const meta = [entity.cuisine, entity.neighborhood, formatDate(newest.date)].filter(Boolean).join(' · ');
       const articleCount = entity.articles.length > 1 ? ` · ${entity.articles.length} articles` : '';
       li.innerHTML = `
-        <p class="story-name">${escapeHtml(entity.name)}</p>
-        <p class="story-meta">${meta}${articleCount}</p>
-        ${newest.title ? `<p class="story-headline">${escapeHtml(newest.title)}</p>` : ''}
-        ${newest.excerpt ? `<p class="story-excerpt">${escapeHtml(newest.excerpt)}</p>` : ''}
+        <div class="story-row">
+          ${newest.image ? `<img class="story-thumb" src="${newest.image}" alt="" loading="lazy">` : ''}
+          <div class="story-text">
+            <p class="story-name">${escapeHtml(entity.name)}</p>
+            <p class="story-meta">${meta}${articleCount}</p>
+            ${newest.title ? `<p class="story-headline">${escapeHtml(newest.title)}</p>` : ''}
+            ${newest.excerpt ? `<p class="story-excerpt">${escapeHtml(newest.excerpt)}</p>` : ''}
+          </div>
+        </div>
       `;
       li.addEventListener('click', () => {
         map.flyTo({ center: [entity.lng, entity.lat], zoom: 16 });

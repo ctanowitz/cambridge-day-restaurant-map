@@ -134,6 +134,7 @@ def main(argv=None) -> int:
                 "excerpt": cell(row, "Excerpt") or None,
                 "url": cell(row, "Article") or None,
                 "title": cell(row, "Headline") or None,
+                "image": cell(row, "Image") or None,
                 "date": cell(row, "Date") or None,
                 "cuisine": cell(row, "Cuisine") or None,
                 "lat": float(lat_raw),
