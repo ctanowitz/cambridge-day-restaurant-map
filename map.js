@@ -4,6 +4,63 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   const CAMBRIDGE_CENTER = [-71.1097, 42.3736];
 
+  // Each article's cuisine was extracted independently by an LLM with no
+  // canonical list, so the raw text has ~300+ near-duplicate variants
+  // ("American", "American Diner", "American comfort food", ...). This
+  // clusters them into a browsable set of categories for the filter dropdown
+  // only -- the raw, more specific text (e.g. "Hunan Chinese", "Japanese
+  // Ramen") is kept untouched for display and search. Category names and
+  // boundaries are drawn from Google's Places API "Food and Drink" place
+  // types (Table A: https://developers.google.com/maps/documentation/places/web-service/place-types),
+  // the closest thing to a standard cuisine taxonomy, merged down from its
+  // ~190 entries to a size that fits a dropdown and matches what's actually
+  // in this dataset. Checked in order -- first match wins -- so a specific
+  // cuisine beats a generic format word (e.g. "Thai Bakery/Cafe" -> Thai,
+  // not Bakery).
+  const CUISINE_RULES = [
+    [/\bthai\b/, 'Thai'],
+    [/\bvietnam/, 'Vietnamese'],
+    [/\bkorea/, 'Korean'],
+    [/\bjapan/, 'Japanese'],
+    [/\b(sichuan|szechuan|hunan|shaanxi|taiwan|dim sum|chinese|chinatown|hong kong)/, 'Chinese'],
+    [/\b(indian|himalay|nepali|bangladesh|pakistan|afghan|sri lankan)/, 'Indian & South Asian'],
+    [/\b(italian|tuscan|neapolitan|sicilian)/, 'Italian'],
+    [/\b(mexic|tex-mex|salvadoran)/, 'Mexican'],
+    [/\bcuban/, 'Cuban'],
+    [/\b(caribbean|jamaican|creole|haitian)/, 'Caribbean'],
+    [/\b(brazil|peruvian|venezuela|latin american|empanada|rotisserie chicken)/, 'Latin American'],
+    [/\b(french|cr[eê]pe)/, 'French'],
+    [/\b(spanish|tapas)/, 'Spanish'],
+    [/\bportugu/, 'Portuguese'],
+    [/\bgreek/, 'Greek'],
+    [/\b(mediterran|lebanes|turkish|israeli|egyptian|palestinian|jordanian|persian|middle eastern)/, 'Mediterranean & Middle Eastern'],
+    [/\b(barbecue|bbq)/, 'Barbecue'],
+    [/\b(southern|cajun|soul food|new orleans)/, 'Southern & Cajun'],
+    [/\bpizza/, 'Pizza'],
+    [/\bburger/, 'Burgers'],
+    [/\b(seafood|oyster|raw bar)/, 'Seafood'],
+    [/\b(sandwich|sub|deli|grilled cheese)/, 'Sandwiches & Delis'],
+    [/\bbagel/, 'Bakery & Bagels'],
+    [/\b(bakery|patisserie|babka|pie)/, 'Bakery & Bagels'],
+    [/\b(ice cream|gelato|frozen yogurt|soft serve|mochi)/, 'Ice Cream & Frozen Treats'],
+    [/\b(doughnut|cookie|dessert|chocolate|confection|candy|cake)/, 'Desserts & Sweets'],
+    [/\b(coffee|cafe|caf[eé]|tea house|boba|juice|smoothie|a[cç]a[ií])/, 'Cafe & Coffee'],
+    [/\b(bar|pub|tavern|brewery|distillery|wine|cocktail|dive bar|beer)/, 'Bars & Pubs'],
+    [/\b(vegan|vegetarian)/, 'Vegetarian & Vegan'],
+    [/\b(grocery|market|bodega|supply|supplies|supermarket|produce|farm stand)/, 'Grocery & Specialty Shop'],
+    [/\b(american|new american|new england|diner|gastropub|comfort food|tavern|farm-to-table|eclectic|hawaiian)/, 'American'],
+    [/\b(fusion|asian|pan-asian|global|multi-cuisine|coastal global|international)/, 'Asian Fusion / Global'],
+  ];
+
+  function cuisineCategory(raw) {
+    if (!raw) return null;
+    const s = raw.toLowerCase();
+    for (const [pattern, category] of CUISINE_RULES) {
+      if (pattern.test(s)) return category;
+    }
+    return 'Other';
+  }
+
   const [restaurantsResp, neighborhoodsResp] = await Promise.all([
     fetch('data/restaurants.json'),
     fetch('data/neighborhoods.geojson'),
@@ -109,6 +166,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   allEntities.forEach((entity, i) => {
     entity._id = i;
     entity.neighborhood = findNeighborhood(entity.lng, entity.lat, entity.address);
+    entity.cuisineCategory = cuisineCategory(entity.cuisine);
   });
   // Newest-published first, by each restaurant's most recent article.
   allEntities.sort((a, b) => (b.articles[0].date || '').localeCompare(a.articles[0].date || ''));
@@ -136,8 +194,12 @@ document.addEventListener('DOMContentLoaded', async () => {
   neighborhoodSelect.appendChild(otherCitiesGroup);
 
   const cuisineSelect = document.getElementById('cuisine-filter');
-  const cuisineNames = [...new Set(allEntities.map(e => e.cuisine).filter(Boolean))].sort();
-  for (const c of cuisineNames) {
+  const cuisineCategories = [...new Set(allEntities.map(e => e.cuisineCategory).filter(Boolean))].sort((a, b) => {
+    if (a === 'Other') return 1;
+    if (b === 'Other') return -1;
+    return a.localeCompare(b);
+  });
+  for (const c of cuisineCategories) {
     const opt = document.createElement('option');
     opt.value = c;
     opt.textContent = c;
@@ -417,7 +479,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     // filters only narrow things down when the search box is empty.
     const filtered = allEntities.filter((entity) => {
       if (!q) {
-        return (!neighborhood || entity.neighborhood === neighborhood) && (!cuisine || entity.cuisine === cuisine);
+        return (!neighborhood || entity.neighborhood === neighborhood) && (!cuisine || entity.cuisineCategory === cuisine);
       }
       return (
         (entity.name && entity.name.toLowerCase().includes(q)) ||
