@@ -44,15 +44,20 @@ document.addEventListener('DOMContentLoaded', async () => {
   // there's no boundary polygon for these (unlike Cambridge's own 13
   // neighborhoods above), so they're read off the restaurant's own address
   // text instead of a point-in-polygon test.
-  const OTHER_CITIES = ['Somerville', 'Boston', 'Arlington', 'Brighton', 'Allston', 'Medford'];
-  const otherCityRe = new RegExp(',\\s*(' + OTHER_CITIES.join('|') + ')\\b', 'i');
+  const OTHER_CITIES = ['Somerville', 'Boston', 'Arlington', 'Medford'];
+  // Boston neighborhoods that get folded into "Boston" rather than listed
+  // separately in the dropdown.
+  const CITY_ALIASES = { Allston: 'Boston', Brighton: 'Boston' };
+  const matchNames = [...OTHER_CITIES, ...Object.keys(CITY_ALIASES)];
+  const otherCityRe = new RegExp(',\\s*(' + matchNames.join('|') + ')\\b', 'i');
 
   function findNeighborhood(lng, lat, address) {
     const feature = neighborhoodFeatures.find(f => pointInPolygonGeometry(lng, lat, f.geometry));
     if (feature) return feature.properties.NAME;
     const m = address ? otherCityRe.exec(address) : null;
     if (!m) return null;
-    return OTHER_CITIES.find(c => c.toLowerCase() === m[1].toLowerCase());
+    const matched = matchNames.find(c => c.toLowerCase() === m[1].toLowerCase());
+    return CITY_ALIASES[matched] || matched;
   }
 
   // Bounding box of a Polygon/MultiPolygon geometry, for zooming to it.
