@@ -109,11 +109,23 @@ def main(argv=None) -> int:
 
     records = []
     skipped_no_coords = 0
+    skipped_incidental = 0
+    skipped_closed = 0
     for row in rows[1:]:
         lat_raw = cell(row, "Latitude")
         lng_raw = cell(row, "Longitude")
         if not lat_raw or not lng_raw:
             skipped_no_coords += 1
+            continue
+        # "No" means Claude classified this as an incidental mention, not what the
+        # article is actually about; blank means not yet classified -- keep those.
+        if cell(row, "Primary Subject").strip().lower() == "no":
+            skipped_incidental += 1
+            continue
+        # Only drop permanent closures -- a temporary closure (renovation, seasonal)
+        # should still show on the map.
+        if cell(row, "Status").strip() == "CLOSED_PERMANENTLY":
+            skipped_closed += 1
             continue
         records.append(
             {
@@ -132,7 +144,12 @@ def main(argv=None) -> int:
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(records, indent=2))
 
-    print(f"Wrote {len(records)} restaurants to {out_path} ({skipped_no_coords} skipped for missing coordinates).")
+    print(
+        f"Wrote {len(records)} restaurants to {out_path} "
+        f"({skipped_no_coords} skipped for missing coordinates, "
+        f"{skipped_incidental} skipped as incidental mentions, "
+        f"{skipped_closed} skipped as permanently closed)."
+    )
     return 0
 
 
