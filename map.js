@@ -110,6 +110,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     entity._id = i;
     entity.neighborhood = findNeighborhood(entity.lng, entity.lat, entity.address);
   });
+  // Newest-published first, by each restaurant's most recent article.
+  allEntities.sort((a, b) => (b.articles[0].date || '').localeCompare(a.articles[0].date || ''));
 
   const neighborhoodSelect = document.getElementById('neighborhood-filter');
   const neighborhoodNames = [...neighborhoodFeatures.map(f => f.properties.NAME)].sort();
@@ -132,6 +134,15 @@ document.addEventListener('DOMContentLoaded', async () => {
     otherCitiesGroup.appendChild(opt);
   }
   neighborhoodSelect.appendChild(otherCitiesGroup);
+
+  const cuisineSelect = document.getElementById('cuisine-filter');
+  const cuisineNames = [...new Set(allEntities.map(e => e.cuisine).filter(Boolean))].sort();
+  for (const c of cuisineNames) {
+    const opt = document.createElement('option');
+    opt.value = c;
+    opt.textContent = c;
+    cuisineSelect.appendChild(opt);
+  }
 
   // Multiple distinct restaurants often share one exact address (food
   // courts, malls) -- points at an identical coordinate can never be split
@@ -355,8 +366,6 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   function renderList(entities) {
     const list = document.getElementById('story-list');
-    const countEl = document.getElementById('result-count');
-    countEl.textContent = `${entities.length} restaurant${entities.length === 1 ? '' : 's'}`;
 
     list.innerHTML = '';
     const frag = document.createDocumentFragment();
@@ -400,14 +409,15 @@ document.addEventListener('DOMContentLoaded', async () => {
   function applyFilters() {
     const q = document.getElementById('search').value.trim().toLowerCase();
     const neighborhood = neighborhoodSelect.value;
+    const cuisine = cuisineSelect.value;
 
     // A search term always searches every restaurant regardless of the
-    // neighborhood filter -- so searching while zoomed into one neighborhood
-    // still finds a match anywhere else in the city. The neighborhood
-    // filter only narrows things down when the search box is empty.
+    // neighborhood/cuisine filters -- so searching while zoomed into one
+    // neighborhood still finds a match anywhere else in the city. Those
+    // filters only narrow things down when the search box is empty.
     const filtered = allEntities.filter((entity) => {
       if (!q) {
-        return !neighborhood || entity.neighborhood === neighborhood;
+        return (!neighborhood || entity.neighborhood === neighborhood) && (!cuisine || entity.cuisine === cuisine);
       }
       return (
         (entity.name && entity.name.toLowerCase().includes(q)) ||
@@ -455,6 +465,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   document.getElementById('search').addEventListener('input', debounce(applyFilters, 150));
   neighborhoodSelect.addEventListener('change', applyFilters);
+  cuisineSelect.addEventListener('change', applyFilters);
 
   function debounce(fn, ms) {
     let t;
