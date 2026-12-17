@@ -40,9 +40,19 @@ document.addEventListener('DOMContentLoaded', async () => {
     return false;
   }
 
-  function findNeighborhood(lng, lat) {
+  // Cities outside Cambridge that Cambridge Day's coverage also reaches --
+  // there's no boundary polygon for these (unlike Cambridge's own 13
+  // neighborhoods above), so they're read off the restaurant's own address
+  // text instead of a point-in-polygon test.
+  const OTHER_CITIES = ['Somerville', 'Boston', 'Arlington', 'Brighton', 'Allston', 'Medford'];
+  const otherCityRe = new RegExp(',\\s*(' + OTHER_CITIES.join('|') + ')\\b', 'i');
+
+  function findNeighborhood(lng, lat, address) {
     const feature = neighborhoodFeatures.find(f => pointInPolygonGeometry(lng, lat, f.geometry));
-    return feature ? feature.properties.NAME : null;
+    if (feature) return feature.properties.NAME;
+    const m = address ? otherCityRe.exec(address) : null;
+    if (!m) return null;
+    return OTHER_CITIES.find(c => c.toLowerCase() === m[1].toLowerCase());
   }
 
   // Bounding box of a Polygon/MultiPolygon geometry, for zooming to it.
@@ -93,17 +103,30 @@ document.addEventListener('DOMContentLoaded', async () => {
   const allEntities = buildRestaurantEntities(rawRows);
   allEntities.forEach((entity, i) => {
     entity._id = i;
-    entity.neighborhood = findNeighborhood(entity.lng, entity.lat);
+    entity.neighborhood = findNeighborhood(entity.lng, entity.lat, entity.address);
   });
 
   const neighborhoodSelect = document.getElementById('neighborhood-filter');
   const neighborhoodNames = [...neighborhoodFeatures.map(f => f.properties.NAME)].sort();
+  const cambridgeGroup = document.createElement('optgroup');
+  cambridgeGroup.label = 'Cambridge neighborhoods';
   for (const n of neighborhoodNames) {
     const opt = document.createElement('option');
     opt.value = n;
     opt.textContent = n;
-    neighborhoodSelect.appendChild(opt);
+    cambridgeGroup.appendChild(opt);
   }
+  neighborhoodSelect.appendChild(cambridgeGroup);
+
+  const otherCitiesGroup = document.createElement('optgroup');
+  otherCitiesGroup.label = 'Other cities';
+  for (const n of [...OTHER_CITIES].sort()) {
+    const opt = document.createElement('option');
+    opt.value = n;
+    opt.textContent = n;
+    otherCitiesGroup.appendChild(opt);
+  }
+  neighborhoodSelect.appendChild(otherCitiesGroup);
 
   // Multiple distinct restaurants often share one exact address (food
   // courts, malls) -- points at an identical coordinate can never be split
@@ -406,7 +429,20 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     if (name) {
       const feature = neighborhoodFeatures.find(f => f.properties.NAME === name);
-      if (feature) map.fitBounds(geometryBounds(feature.geometry), { padding: 40 });
+      if (feature) {
+        map.fitBounds(geometryBounds(feature.geometry), { padding: 40 });
+      } else {
+        // One of OTHER_CITIES -- no boundary polygon, so fit to its restaurants instead.
+        const points = allEntities.filter(e => e.neighborhood === name).map(e => [e.lng, e.lat]);
+        if (points.length) {
+          const lngs = points.map(p => p[0]);
+          const lats = points.map(p => p[1]);
+          map.fitBounds(
+            [[Math.min(...lngs), Math.min(...lats)], [Math.max(...lngs), Math.max(...lats)]],
+            { padding: 60, maxZoom: 15 }
+          );
+        }
+      }
     } else {
       map.easeTo({ center: CAMBRIDGE_CENTER, zoom: 12.5 });
     }
