@@ -241,11 +241,11 @@ html, body {
   margin: 0 0 6px;
 }
 
-//.popup-neighborhood {
-//  font-size: 11px;
-//  color: #888;
-//  margin: 0 0 6px;
-// }
+.popup-neighborhood {
+  font-size: 11px;
+  color: #888;
+  margin: 0 0 6px;
+ }
 
 .popup-excerpt {
   font-size: 12.5px;
